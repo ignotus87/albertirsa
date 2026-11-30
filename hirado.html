@@ -23,6 +23,14 @@ h1 { margin: 0 0 24px; font-size: clamp(32px, 5vw, 52px); line-height: 1.1; }
 .issue h3 { width: fit-content; margin: 0 0 12px; padding: 2px 8px; border: 1px solid var(--line); border-radius: 16px; font: 400 14px/1.5 Georgia, serif; }
 .issue p { margin: 0 0 12px; }
 .pdf-link { color: var(--ink); font-weight: 700; overflow-wrap: anywhere; }
+.archive-search { margin-bottom: 32px; }
+.search-row { display: flex; gap: 8px; }
+.search-row input { width: 100%; min-width: 0; padding: 10px 12px; border: 1px solid var(--line); border-radius: 4px; background: #f7f5f1; color: var(--ink); font: 400 16px/1.4 Georgia, serif; }
+.search-status { min-height: 24px; margin: 12px 0 0; }
+.search-results { display: grid; gap: 10px; }
+.search-result { padding: 12px; border: 1px solid var(--line); background: rgba(247, 245, 241, 0.55); }
+.search-result a { color: var(--ink); font-weight: 700; }
+.search-result p { margin: 6px 0 0; }
 footer { padding-block: 24px 48px; border-top: 1px solid var(--line); }
 @media (max-width: 600px) {
   header, main, footer { width: min(100% - 24px, 1340px); }
@@ -37,6 +45,14 @@ footer { padding-block: 24px 48px; border-top: 1px solid var(--line); }
   </header>
   <main>
     <h1>Albertirsai Híradó - archívum</h1>
+    <section class="archive-search" aria-labelledby="search-heading">
+      <h2 id="search-heading">Keresés a Híradó szövegében</h2>
+      <div class="search-row">
+        <input id="hirado-search" type="search" placeholder="Szó vagy kifejezés" aria-label="Keresés a Híradó szövegében" autocomplete="off">
+      </div>
+      <p class="search-status" id="search-status" role="status"></p>
+      <div class="search-results" id="search-results"></div>
+    </section>
     <nav class="year-nav" aria-label="Híradó évfolyamok">
     <a href="#year-2026">2026</a>
     <a href="#year-2025">2025</a>
@@ -549,5 +565,6 @@ footer { padding-block: 24px 48px; border-top: 1px solid var(--line); }
   <footer>
     <p>Albertirsa</p>
   </footer>
+  <script src="assets/js/hirado-search.js"></script>
 </body>
 </html>

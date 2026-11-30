@@ -1,0 +1,11 @@
+{
+  "name": "albertirsa-hirado-index",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "index-hirado": "node scripts/index-hirado-pdfs.js"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^5.4.449"
+  }
+}

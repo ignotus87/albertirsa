@@ -1,33 +1,45 @@
 -----------------------
-# README
+# Albertirsa website
 -----------------------
 
-Listrace is a bootstrap 3 framework based html5/css3 directory listing template.It will help developers to rapidly built a directory website
+## Adding a new Albertirsai Híradó PDF
 
+Place the new OCR-ed PDF in:
 
-Template Info:
------------------------
-Name: 		Listrace - free directory template
-Version: 	1.0
-Author: 	ThemeSINE
-Website: 	https://www.themesine.com/
+  albertirsai-hirado/
 
+Use the filename format:
 
-Changelog:
------------------------
-Version 1.0 21-05-2018
-- initial release 
+  albertirsai-hirado-YYYY-MM.pdf
 
+First-time setup, from the project root:
 
-Credits:
------------------------
-- Twitter Bootstrap http://getbootstrap.com
-- jQuery http://jquery.org
-- Modernizr https://modernizr.com/
-- Sticky.js http://stickyjs.com/
-- JQuery easing https://github.com/gdsmith/jquery.easing
-- Bootsnav http://bootsnav.danurstrap.com/
+  npm install
 
-License:
------------------------
-Free License - https://www.themesine.com/license/
+Then add a PDF and generate or update its text index:
+
+  npm run index-hirado
+
+The command creates a text dump for every new or changed PDF in:
+
+  albertirsai-hirado-text/
+
+It also creates the search index:
+
+  albertirsai-hirado-text/search-index.json
+
+Existing unchanged PDFs are skipped automatically. To rebuild all text dumps and the entire index, run:
+
+  npm run index-hirado -- --force
+
+## Searching
+
+The search box on hirado.html searches the generated index. Results show the issue year and number, the matching PDF page, and a link directly to that PDF page.
+
+For local testing:
+
+  npx --yes http-server . -p 8080
+
+Then open:
+
+  http://localhost:8080/hirado.html
