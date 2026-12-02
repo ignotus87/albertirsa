@@ -3,7 +3,9 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs';
+import { extractPageText, hasLegacyEncoding } from './hirado-text.js';
 
+const extractionVersion = 2;
 const scriptDirectory = path.dirname(fileURLToPath(import.meta.url));
 const rootDirectory = path.resolve(scriptDirectory, '..');
 const pdfDirectory = path.join(rootDirectory, 'albertirsai-hirado');
@@ -16,7 +18,9 @@ await fs.mkdir(textDirectory, { recursive: true });
 let previousIndex = { documents: [] };
 try {
   previousIndex = JSON.parse(await fs.readFile(indexPath, 'utf8'));
-} catch {}
+} catch (error) {
+  if (error.code !== 'ENOENT') throw error;
+}
 
 const previousDocuments = new Map(
   (previousIndex.documents || []).map(document => [document.fileName, document])
@@ -39,7 +43,11 @@ for (const fileName of pdfFiles) {
   const textPath = path.join(textDirectory, fileName.replace(/\.pdf$/i, '.txt'));
   const previous = previousDocuments.get(fileName);
 
-  if (!force && previous?.sha256 === hash && await fs.stat(textPath).then(() => true).catch(() => false)) {
+  if (!force && previousIndex.extractionVersion === extractionVersion && previous?.sha256 === hash &&
+      await fs.stat(textPath).then(() => true, error => {
+        if (error.code === 'ENOENT') return false;
+        throw error;
+      })) {
     documents.push(previous);
     continue;
   }
@@ -50,11 +58,17 @@ for (const fileName of pdfFiles) {
   for (let pageNumber = 1; pageNumber <= pdf.numPages; pageNumber += 1) {
     const page = await pdf.getPage(pageNumber);
     const content = await page.getTextContent();
-    const text = content.items.map(item => ('str' in item ? item.str : '')).join(' ')
-      .replace(/\s+/g, ' ')
-      .trim();
+    const fontNames = {};
+    if (hasLegacyEncoding(content.items)) {
+      await page.getOperatorList();
+      for (const font of Object.keys(content.styles)) {
+        if (page.commonObjs.has(font)) fontNames[font] = page.commonObjs.get(font).name;
+      }
+    }
+    const text = extractPageText(content.items, fontNames);
     pages.push({ page: pageNumber, text });
   }
+  await pdf.destroy();
 
   const issueMatch = fileName.match(/(?:^|[^0-9])(20[0-9]{2})[-_]?([0-9]{2})(?:[^0-9]|$)/i);
   const year = issueMatch?.[1] || '';
@@ -87,5 +101,5 @@ documents.sort((a, b) => {
   return yearComparison || b.issue.localeCompare(a.issue);
 });
 
-await fs.writeFile(indexPath, JSON.stringify({ generatedAt: new Date().toISOString(), documents }, null, 2), 'utf8');
+await fs.writeFile(indexPath, JSON.stringify({ generatedAt: new Date().toISOString(), extractionVersion, documents }, null, 2), 'utf8');
 console.log(`Done. ${processed} PDF(s) indexed; ${documents.length} PDF(s) available.`);

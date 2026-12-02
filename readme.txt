@@ -28,7 +28,12 @@ It also creates the search index:
 
   albertirsai-hirado-text/search-index.json
 
-Existing unchanged PDFs are skipped automatically. To rebuild all text dumps and the entire index, run:
+Existing unchanged PDFs are skipped automatically; a change to the extraction version
+rebuilds them. The indexer repairs the legacy Hungarian font encoding and joins
+words split across PDF text items or line breaks. It uses the PDF's existing text
+and OCR layers, so it cannot correct recognition errors in those layers.
+
+To rebuild all text dumps and the entire index, run:
 
   npm run index-hirado -- --force
 
