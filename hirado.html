@@ -23,7 +23,8 @@ h1 { margin: 0 0 24px; font-size: clamp(32px, 5vw, 52px); line-height: 1.1; }
 .complete-year { margin-left: 0.35em; color: #218838; font-size: 0.8em; }
 .issue-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
 .issue { padding: 16px; border: 1px solid var(--line); }
-.issue h3 { width: fit-content; margin: 0 0 12px; padding: 2px 8px; border: 1px solid var(--line); border-radius: 16px; font: 400 14px/1.5 Georgia, serif; }
+.issue h3 { width: fit-content; margin: 0 0 12px; padding: 2px 8px; border: 1px solid var(--line); border-radius: 16px; font: 400 14px/1.5 Georgia, serif; cursor: pointer; }
+.issue h3:hover, .issue h3:focus-visible { background: var(--accent); outline: none; }
 .issue p { margin: 0 0 12px; }
 .pdf-link { color: var(--ink); font-weight: 700; overflow-wrap: anywhere; }
 .archive-search { margin-bottom: 32px; }
@@ -102,20 +103,16 @@ footer { padding-block: 24px 48px; border-top: 1px solid var(--line); }
     <p>XXXVIII. évfolyam. Minden szám elérhető. Megjelenés: negyedévente: a 3., 6., 9. és 11. hónapban jelent meg lapszám.</p>
     <div class="issue-list">
       <article class="issue">
-        <h3><time datetime="2026-03">2026.03</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1NsTUMOEdY1eDyQqm-xvX6Qhfg1HTW8Vp/view?usp=drive_link" aria-label="Albertirsai Híradó 2026.03 lapszám megnyitása">albertirsai-hirado-2026-03.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1NsTUMOEdY1eDyQqm-xvX6Qhfg1HTW8Vp/view?usp=drive_link" aria-label="Albertirsai Híradó 2026.03 lapszám megnyitása"><time datetime="2026-03">2026.03</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2026-06">2026.06</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1zCDVZ6_GZeEKciFZgulyA41GRR5ROsxs/view?usp=drive_link" aria-label="Albertirsai Híradó 2026.06 lapszám megnyitása">albertirsai-hirado-2026-06.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1zCDVZ6_GZeEKciFZgulyA41GRR5ROsxs/view?usp=drive_link" aria-label="Albertirsai Híradó 2026.06 lapszám megnyitása"><time datetime="2026-06">2026.06</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2026-09">2026.09</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1-PA8KlcRKF1OPTfvrHPdrv-QiM8qHNcP/view?usp=drive_link" aria-label="Albertirsai Híradó 2026.09 lapszám megnyitása">albertirsai-hirado-2026-09.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1-PA8KlcRKF1OPTfvrHPdrv-QiM8qHNcP/view?usp=drive_link" aria-label="Albertirsai Híradó 2026.09 lapszám megnyitása"><time datetime="2026-09">2026.09</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2026-11">2026.11</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1C9DP1W_TKGyCHOi26ZHcASo08_bdEyP8/view?usp=drive_link" aria-label="Albertirsai Híradó 2026.11 lapszám megnyitása">albertirsai-hirado-2026-11.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1C9DP1W_TKGyCHOi26ZHcASo08_bdEyP8/view?usp=drive_link" aria-label="Albertirsai Híradó 2026.11 lapszám megnyitása"><time datetime="2026-11">2026.11</time></h3>
       </article>
     </div>
   </section>
@@ -125,24 +122,19 @@ footer { padding-block: 24px 48px; border-top: 1px solid var(--line); }
     <p>XXXVII. évfolyam. Minden szám elérhető. A megjelenési gyakoriság a 2025-ös évben névlegesen negyedévesre változott. Valójában ebben az évben csak az 1., 3., 6., 9. és 11. hónapban jelent meg lapszám.</p>
     <div class="issue-list">
       <article class="issue">
-        <h3><time datetime="2025-01">2025.01</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1snNUxSgEmPDXi9ZHfojTw4liG98Oq43e/view?usp=drive_link" aria-label="Albertirsai Híradó 2025.01 lapszám megnyitása">albertirsai-hirado-2025-01.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1snNUxSgEmPDXi9ZHfojTw4liG98Oq43e/view?usp=drive_link" aria-label="Albertirsai Híradó 2025.01 lapszám megnyitása"><time datetime="2025-01">2025.01</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2025-03">2025.03</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1VFOGYqyqlg6mzwTIZ96KiFA3wfz9pZlz/view?usp=drive_link" aria-label="Albertirsai Híradó 2025.03 lapszám megnyitása">albertirsai-hirado-2025-03.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1VFOGYqyqlg6mzwTIZ96KiFA3wfz9pZlz/view?usp=drive_link" aria-label="Albertirsai Híradó 2025.03 lapszám megnyitása"><time datetime="2025-03">2025.03</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2025-06">2025.06</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1y6tXFXijR_yd6GhE24z7WM4ypCnpIRHG/view?usp=drive_link" aria-label="Albertirsai Híradó 2025.06 lapszám megnyitása">albertirsai-hirado-2025-06.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1y6tXFXijR_yd6GhE24z7WM4ypCnpIRHG/view?usp=drive_link" aria-label="Albertirsai Híradó 2025.06 lapszám megnyitása"><time datetime="2025-06">2025.06</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2025-09">2025.09</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1RYTOr9DSN7FsQ03qk1-oc-BEugqEhosd/view?usp=drive_link" aria-label="Albertirsai Híradó 2025.09 lapszám megnyitása">albertirsai-hirado-2025-09.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1RYTOr9DSN7FsQ03qk1-oc-BEugqEhosd/view?usp=drive_link" aria-label="Albertirsai Híradó 2025.09 lapszám megnyitása"><time datetime="2025-09">2025.09</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2025-11">2025.11</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/12EELz7wb4GMLCHq3nOXSD6MYZGA_Rucq/view?usp=drive_link" aria-label="Albertirsai Híradó 2025.11 lapszám megnyitása">albertirsai-hirado-2025-11.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/12EELz7wb4GMLCHq3nOXSD6MYZGA_Rucq/view?usp=drive_link" aria-label="Albertirsai Híradó 2025.11 lapszám megnyitása"><time datetime="2025-11">2025.11</time></h3>
       </article>
     </div>
   </section>
@@ -152,48 +144,37 @@ footer { padding-block: 24px 48px; border-top: 1px solid var(--line); }
 	<p>XXXVI. évfolyam. A teljes évfolyam elérhető. Rendszeresség: havonta, de nem jelent meg a lap a 11. hónapban.</p>
     <div class="issue-list">
       <article class="issue">
-        <h3><time datetime="2024-01">2024.01</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1RTTklNK0axUBHHXCN3ManGO3YJWF8J1C/view?usp=drive_link" aria-label="Albertirsai Híradó 2024.01 lapszám megnyitása">albertirsai-hirado-2024-01.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1RTTklNK0axUBHHXCN3ManGO3YJWF8J1C/view?usp=drive_link" aria-label="Albertirsai Híradó 2024.01 lapszám megnyitása"><time datetime="2024-01">2024.01</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2024-02">2024.02</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1ra3adKen-9IdWUkFcj6Pe-1A3bJ2AzAG/view?usp=drive_link" aria-label="Albertirsai Híradó 2024.02 lapszám megnyitása">albertirsai-hirado-2024-02.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1ra3adKen-9IdWUkFcj6Pe-1A3bJ2AzAG/view?usp=drive_link" aria-label="Albertirsai Híradó 2024.02 lapszám megnyitása"><time datetime="2024-02">2024.02</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2024-03">2024.03</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1sWl6RGE5Kvz1yVPzzYZf9WEftfaniREs/view?usp=drive_link" aria-label="Albertirsai Híradó 2024.03 lapszám megnyitása">albertirsai-hirado-2024-03.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1sWl6RGE5Kvz1yVPzzYZf9WEftfaniREs/view?usp=drive_link" aria-label="Albertirsai Híradó 2024.03 lapszám megnyitása"><time datetime="2024-03">2024.03</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2024-04">2024.04</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1x8pCb8alamzFFjIV043JhKeS6761opYf/view?usp=drive_link" aria-label="Albertirsai Híradó 2024.04 lapszám megnyitása">albertirsai-hirado-2024-04.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1x8pCb8alamzFFjIV043JhKeS6761opYf/view?usp=drive_link" aria-label="Albertirsai Híradó 2024.04 lapszám megnyitása"><time datetime="2024-04">2024.04</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2024-05">2024.05</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1ZqWdjEJYqcPhPp-D0u9WdFcwkIgs2kbc/view?usp=drive_link" aria-label="Albertirsai Híradó 2024.05 lapszám megnyitása">albertirsai-hirado-2024-05.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1ZqWdjEJYqcPhPp-D0u9WdFcwkIgs2kbc/view?usp=drive_link" aria-label="Albertirsai Híradó 2024.05 lapszám megnyitása"><time datetime="2024-05">2024.05</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2024-06">2024.06</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1FSRp0EDqnLL0XG9XG8hR5oXzv_dJdKH3/view?usp=drive_link" aria-label="Albertirsai Híradó 2024.06 lapszám megnyitása">albertirsai-hirado-2024-06.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1FSRp0EDqnLL0XG9XG8hR5oXzv_dJdKH3/view?usp=drive_link" aria-label="Albertirsai Híradó 2024.06 lapszám megnyitása"><time datetime="2024-06">2024.06</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2024-07">2024.07</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1c9x-fi3PXVGlCelVxD6IZJreg4fsHi2z/view?usp=drive_link" aria-label="Albertirsai Híradó 2024.07 lapszám megnyitása">albertirsai-hirado-2024-07.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1c9x-fi3PXVGlCelVxD6IZJreg4fsHi2z/view?usp=drive_link" aria-label="Albertirsai Híradó 2024.07 lapszám megnyitása"><time datetime="2024-07">2024.07</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2024-08">2024.08</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1Nq8SC3-GZdVU_GEi5_CWLI4Qp-CXMltc/view?usp=drive_link" aria-label="Albertirsai Híradó 2024.08 lapszám megnyitása">albertirsai-hirado-2024-08.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1Nq8SC3-GZdVU_GEi5_CWLI4Qp-CXMltc/view?usp=drive_link" aria-label="Albertirsai Híradó 2024.08 lapszám megnyitása"><time datetime="2024-08">2024.08</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2024-09">2024.09</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1m3Khlm0SdWtKwieWRaAEnafmrXO5aeDU/view?usp=drive_link" aria-label="Albertirsai Híradó 2024.09 lapszám megnyitása">albertirsai-hirado-2024-09.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1m3Khlm0SdWtKwieWRaAEnafmrXO5aeDU/view?usp=drive_link" aria-label="Albertirsai Híradó 2024.09 lapszám megnyitása"><time datetime="2024-09">2024.09</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2024-10">2024.10</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/12UEqEB5rA06gpOan6yU85Dtonx_IShbq/view?usp=drive_link" aria-label="Albertirsai Híradó 2024.10 lapszám megnyitása">albertirsai-hirado-2024-10.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/12UEqEB5rA06gpOan6yU85Dtonx_IShbq/view?usp=drive_link" aria-label="Albertirsai Híradó 2024.10 lapszám megnyitása"><time datetime="2024-10">2024.10</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2024-12">2024.12</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1RXZUjMWjiF46vLiZYqyB1PKWu-mAz5g7/view?usp=drive_link" aria-label="Albertirsai Híradó 2024.12 lapszám megnyitása">albertirsai-hirado-2024-12.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1RXZUjMWjiF46vLiZYqyB1PKWu-mAz5g7/view?usp=drive_link" aria-label="Albertirsai Híradó 2024.12 lapszám megnyitása"><time datetime="2024-12">2024.12</time></h3>
       </article>
     </div>
   </section>
@@ -203,52 +184,40 @@ footer { padding-block: 24px 48px; border-top: 1px solid var(--line); }
     <p>XXXV. évfolyam, a teljes évfolyam elérhető. Rendszeresség: havonta</p>
     <div class="issue-list">
       <article class="issue">
-        <h3><time datetime="2023-01">2023.01</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1invAkowxYjat-Po2_UQodYZOHBWrNvTO/view?usp=drive_link" aria-label="Albertirsai Híradó 2023.01 lapszám megnyitása">albertirsai-hirado-2023-01.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1invAkowxYjat-Po2_UQodYZOHBWrNvTO/view?usp=drive_link" aria-label="Albertirsai Híradó 2023.01 lapszám megnyitása"><time datetime="2023-01">2023.01</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2023-02">2023.02</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/162Q5PrXzthFH2KlWsj5C74pVrF_EOQib/view?usp=drive_link" aria-label="Albertirsai Híradó 2023.02 lapszám megnyitása">albertirsai-hirado-2023-02.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/162Q5PrXzthFH2KlWsj5C74pVrF_EOQib/view?usp=drive_link" aria-label="Albertirsai Híradó 2023.02 lapszám megnyitása"><time datetime="2023-02">2023.02</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2023-03">2023.03</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1ed5RGXy3C5si8dd-c9pFD1EWy-j-OLUC/view?usp=drive_link" aria-label="Albertirsai Híradó 2023.03 lapszám megnyitása">albertirsai-hirado-2023-03.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1ed5RGXy3C5si8dd-c9pFD1EWy-j-OLUC/view?usp=drive_link" aria-label="Albertirsai Híradó 2023.03 lapszám megnyitása"><time datetime="2023-03">2023.03</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2023-04">2023.04</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1bPhjjBBDxBxbi17gbsPM9mpWHqoZhPHo/view?usp=drive_link" aria-label="Albertirsai Híradó 2023.04 lapszám megnyitása">albertirsai-hirado-2023-04.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1bPhjjBBDxBxbi17gbsPM9mpWHqoZhPHo/view?usp=drive_link" aria-label="Albertirsai Híradó 2023.04 lapszám megnyitása"><time datetime="2023-04">2023.04</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2023-05">2023.05</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1Qli69mN5xVbi4PeaY5nO82EHuRolk98i/view?usp=drive_link" aria-label="Albertirsai Híradó 2023.05 lapszám megnyitása">albertirsai-hirado-2023-05.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1Qli69mN5xVbi4PeaY5nO82EHuRolk98i/view?usp=drive_link" aria-label="Albertirsai Híradó 2023.05 lapszám megnyitása"><time datetime="2023-05">2023.05</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2023-06">2023.06</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1yVfZOEb_5cl61pbk3M6yt3mfTLeZtHrh/view?usp=drive_link" aria-label="Albertirsai Híradó 2023.06 lapszám megnyitása">albertirsai-hirado-2023-06.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1yVfZOEb_5cl61pbk3M6yt3mfTLeZtHrh/view?usp=drive_link" aria-label="Albertirsai Híradó 2023.06 lapszám megnyitása"><time datetime="2023-06">2023.06</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2023-07">2023.07</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1T8UFPG5yKei_EiEUi5waRLv-XOUA_xau/view?usp=drive_link" aria-label="Albertirsai Híradó 2023.07 lapszám megnyitása">albertirsai-hirado-2023-07.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1T8UFPG5yKei_EiEUi5waRLv-XOUA_xau/view?usp=drive_link" aria-label="Albertirsai Híradó 2023.07 lapszám megnyitása"><time datetime="2023-07">2023.07</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2023-08">2023.08</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/16yVlpgn9DD2FX4vDpXGI0NSgRol99x0t/view?usp=drive_link" aria-label="Albertirsai Híradó 2023.08 lapszám megnyitása">albertirsai-hirado-2023-08.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/16yVlpgn9DD2FX4vDpXGI0NSgRol99x0t/view?usp=drive_link" aria-label="Albertirsai Híradó 2023.08 lapszám megnyitása"><time datetime="2023-08">2023.08</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2023-09">2023.09</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1hLi7_m4PWRjgRx8sEfYPT9BMdkwWcRDp/view?usp=drive_link" aria-label="Albertirsai Híradó 2023.09 lapszám megnyitása">albertirsai-hirado-2023-09.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1hLi7_m4PWRjgRx8sEfYPT9BMdkwWcRDp/view?usp=drive_link" aria-label="Albertirsai Híradó 2023.09 lapszám megnyitása"><time datetime="2023-09">2023.09</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2023-10">2023.10</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1xAQZtMWtNb5pqsDRnsxXRtlSgQAQjB3w/view?usp=drive_link" aria-label="Albertirsai Híradó 2023.10 lapszám megnyitása">albertirsai-hirado-2023-10.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1xAQZtMWtNb5pqsDRnsxXRtlSgQAQjB3w/view?usp=drive_link" aria-label="Albertirsai Híradó 2023.10 lapszám megnyitása"><time datetime="2023-10">2023.10</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2023-11">2023.11</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1amvLw8vs4dcMQHLV83ZdGj_j2A7uw_Cn/view?usp=drive_link" aria-label="Albertirsai Híradó 2023.11 lapszám megnyitása">albertirsai-hirado-2023-11.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1amvLw8vs4dcMQHLV83ZdGj_j2A7uw_Cn/view?usp=drive_link" aria-label="Albertirsai Híradó 2023.11 lapszám megnyitása"><time datetime="2023-11">2023.11</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2023-12">2023.12</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1DpUv8bwRzEnQaQ1BYds3bgoU00_M0t97/view?usp=drive_link" aria-label="Albertirsai Híradó 2023.12 lapszám megnyitása">albertirsai-hirado-2023-12.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1DpUv8bwRzEnQaQ1BYds3bgoU00_M0t97/view?usp=drive_link" aria-label="Albertirsai Híradó 2023.12 lapszám megnyitása"><time datetime="2023-12">2023.12</time></h3>
       </article>
     </div>
   </section>
@@ -258,52 +227,40 @@ footer { padding-block: 24px 48px; border-top: 1px solid var(--line); }
     <p>XXXIV. évfolyam. Minden lapszám elérhető. Rendszeresség: havonta</p>
     <div class="issue-list">
       <article class="issue">
-        <h3><time datetime="2022-01">2022.01</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1m0vkZmoQxZG3PfMBqRk499szxWH6ft-2/view?usp=drive_link" aria-label="Albertirsai Híradó 2022.01 lapszám megnyitása">albertirsai-hirado-2022-01.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1m0vkZmoQxZG3PfMBqRk499szxWH6ft-2/view?usp=drive_link" aria-label="Albertirsai Híradó 2022.01 lapszám megnyitása"><time datetime="2022-01">2022.01</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2022-02">2022.02</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1F2v1z7KREH7tHkYuhYRLV79TL5Pt-6vk/view?usp=drive_link" aria-label="Albertirsai Híradó 2022.02 lapszám megnyitása">albertirsai-hirado-2022-02.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1F2v1z7KREH7tHkYuhYRLV79TL5Pt-6vk/view?usp=drive_link" aria-label="Albertirsai Híradó 2022.02 lapszám megnyitása"><time datetime="2022-02">2022.02</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2022-03">2022.03</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1_68435O3pH1J28R6FQlDKLjDYyWI8Y5Q/view?usp=drive_link" aria-label="Albertirsai Híradó 2022.03 lapszám megnyitása">albertirsai-hirado-2022-03.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1_68435O3pH1J28R6FQlDKLjDYyWI8Y5Q/view?usp=drive_link" aria-label="Albertirsai Híradó 2022.03 lapszám megnyitása"><time datetime="2022-03">2022.03</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2022-04">2022.04</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1Kr67u0Bl1IZCLfpQMEUaB8VxlC-T6dJr/view?usp=drive_link" aria-label="Albertirsai Híradó 2022.04 lapszám megnyitása">albertirsai-hirado-2022-04.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1Kr67u0Bl1IZCLfpQMEUaB8VxlC-T6dJr/view?usp=drive_link" aria-label="Albertirsai Híradó 2022.04 lapszám megnyitása"><time datetime="2022-04">2022.04</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2022-05">2022.05</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1APJ-qTsSr-YoA_EtZD3XdVJzcTRdf8Tb/view?usp=drive_link" aria-label="Albertirsai Híradó 2022.05 lapszám megnyitása">albertirsai-hirado-2022-05.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1APJ-qTsSr-YoA_EtZD3XdVJzcTRdf8Tb/view?usp=drive_link" aria-label="Albertirsai Híradó 2022.05 lapszám megnyitása"><time datetime="2022-05">2022.05</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2022-06">2022.06</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1Pq8F3tGOW1V8YMaw1luH0pO1fU0qCJc8/view?usp=drive_link" aria-label="Albertirsai Híradó 2022.06 lapszám megnyitása">albertirsai-hirado-2022-06.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1Pq8F3tGOW1V8YMaw1luH0pO1fU0qCJc8/view?usp=drive_link" aria-label="Albertirsai Híradó 2022.06 lapszám megnyitása"><time datetime="2022-06">2022.06</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2022-07">2022.07</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1I15AezFtwIHFUh0P5nKDWvyYCFWwzEg3/view?usp=drive_link" aria-label="Albertirsai Híradó 2022.07 lapszám megnyitása">albertirsai-hirado-2022-07.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1I15AezFtwIHFUh0P5nKDWvyYCFWwzEg3/view?usp=drive_link" aria-label="Albertirsai Híradó 2022.07 lapszám megnyitása"><time datetime="2022-07">2022.07</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2022-08">2022.08</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1PtVWcvZ2utJ7pcY8ZcOBRILk9zVrPjkc/view?usp=drive_link" aria-label="Albertirsai Híradó 2022.08 lapszám megnyitása">albertirsai-hirado-2022-08.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1PtVWcvZ2utJ7pcY8ZcOBRILk9zVrPjkc/view?usp=drive_link" aria-label="Albertirsai Híradó 2022.08 lapszám megnyitása"><time datetime="2022-08">2022.08</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2022-09">2022.09</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1ePKq5I3dL3y1TBzD08WBzzDMU4RBBeom/view?usp=drive_link" aria-label="Albertirsai Híradó 2022.09 lapszám megnyitása">albertirsai-hirado-2022-09.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1ePKq5I3dL3y1TBzD08WBzzDMU4RBBeom/view?usp=drive_link" aria-label="Albertirsai Híradó 2022.09 lapszám megnyitása"><time datetime="2022-09">2022.09</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2022-10">2022.10</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1exZZFbjcFGTesfUJgvDRtE1M0u8RJptM/view?usp=drive_link" aria-label="Albertirsai Híradó 2022.10 lapszám megnyitása">albertirsai-hirado-2022-10.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1exZZFbjcFGTesfUJgvDRtE1M0u8RJptM/view?usp=drive_link" aria-label="Albertirsai Híradó 2022.10 lapszám megnyitása"><time datetime="2022-10">2022.10</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2022-11">2022.11</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1lIVooO2wX80f1QYkHQcc_Ibo8VUPEbix/view?usp=drive_link" aria-label="Albertirsai Híradó 2022.11 lapszám megnyitása">albertirsai-hirado-2022-11.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1lIVooO2wX80f1QYkHQcc_Ibo8VUPEbix/view?usp=drive_link" aria-label="Albertirsai Híradó 2022.11 lapszám megnyitása"><time datetime="2022-11">2022.11</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2022-12">2022.12</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1lcC0ReyMVRUK3teREQRqQq96yDlIX_fk/view?usp=drive_link" aria-label="Albertirsai Híradó 2022.12 lapszám megnyitása">albertirsai-hirado-2022-12.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1lcC0ReyMVRUK3teREQRqQq96yDlIX_fk/view?usp=drive_link" aria-label="Albertirsai Híradó 2022.12 lapszám megnyitása"><time datetime="2022-12">2022.12</time></h3>
       </article>
     </div>
   </section>
@@ -313,16 +270,13 @@ footer { padding-block: 24px 48px; border-top: 1px solid var(--line); }
     <p>XXXIII. évfolyam, rendszeresség: havonta</p>
     <div class="issue-list">
       <article class="issue">
-        <h3><time datetime="2021-10">2021.10</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1kCqxJA5ls2xSU4KxnT9xuJTEO28N-Dxt/view?usp=drive_link" aria-label="Albertirsai Híradó 2021.10 lapszám megnyitása">Albertirsai-Hirado-2021-10.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1kCqxJA5ls2xSU4KxnT9xuJTEO28N-Dxt/view?usp=drive_link" aria-label="Albertirsai Híradó 2021.10 lapszám megnyitása"><time datetime="2021-10">2021.10</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2021-11">2021.11</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1k62l58it_1SutI3W4klFcSLTItot9W1l/view?usp=drive_link" aria-label="Albertirsai Híradó 2021.11 lapszám megnyitása">Albertirsai-Hirado-2021-11.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1k62l58it_1SutI3W4klFcSLTItot9W1l/view?usp=drive_link" aria-label="Albertirsai Híradó 2021.11 lapszám megnyitása"><time datetime="2021-11">2021.11</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2021-12">2021.12</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/18cE1mCSab0GNO8Fuu6KkcqRZvovbjGGs/view?usp=drive_link" aria-label="Albertirsai Híradó 2021.12 lapszám megnyitása">Albertirsai-Hirado-2021-12.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/18cE1mCSab0GNO8Fuu6KkcqRZvovbjGGs/view?usp=drive_link" aria-label="Albertirsai Híradó 2021.12 lapszám megnyitása"><time datetime="2021-12">2021.12</time></h3>
       </article>
     </div>
   </section>
@@ -332,12 +286,10 @@ footer { padding-block: 24px 48px; border-top: 1px solid var(--line); }
     <p>XXXII. évfolyam, rendszeresség: havonta</p>
     <div class="issue-list">
 	<article class="issue">
-        <h3><time datetime="2020-01">2020.01</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1JhlQuQAkt4hLmpSwf0lXyIKFk97rRzaa/view?usp=drive_link" aria-label="Albertirsai Híradó 2020.01 lapszám megnyitása">albertirsai-hirado-2020-01.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1JhlQuQAkt4hLmpSwf0lXyIKFk97rRzaa/view?usp=drive_link" aria-label="Albertirsai Híradó 2020.01 lapszám megnyitása"><time datetime="2020-01">2020.01</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2020-06">2020.06</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/16tgQLc2UJS9zOcQUkbYYvD_AqDZkgiBk/view?usp=drive_link" aria-label="Albertirsai Híradó 2020.06 lapszám megnyitása">albertirsai-hirado-2020-06.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/16tgQLc2UJS9zOcQUkbYYvD_AqDZkgiBk/view?usp=drive_link" aria-label="Albertirsai Híradó 2020.06 lapszám megnyitása"><time datetime="2020-06">2020.06</time></h3>
       </article>
     </div>
   </section>
@@ -347,48 +299,37 @@ footer { padding-block: 24px 48px; border-top: 1px solid var(--line); }
     <p>XXIX. évfolyam, rendszeresség: havonta</p>
     <div class="issue-list">
       <article class="issue">
-        <h3><time datetime="2017-01">2017.01</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1sm4aQz95-VaKVAZECiyriha8OxBjfMq9/view?usp=drive_link" aria-label="Albertirsai Híradó 2017.01 lapszám megnyitása">albertirsai-hirado-2017-01.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1sm4aQz95-VaKVAZECiyriha8OxBjfMq9/view?usp=drive_link" aria-label="Albertirsai Híradó 2017.01 lapszám megnyitása"><time datetime="2017-01">2017.01</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2017-02">2017.02</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1gdEGmp-88mER_8pdYUWH-1GAvectcaCZ/view?usp=drive_link" aria-label="Albertirsai Híradó 2017.02 lapszám megnyitása">albertirsai-hirado-2017-02.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1gdEGmp-88mER_8pdYUWH-1GAvectcaCZ/view?usp=drive_link" aria-label="Albertirsai Híradó 2017.02 lapszám megnyitása"><time datetime="2017-02">2017.02</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2017-03">2017.03</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1QN5cm2M5nUYt1wZYWq-Q-54c5eBMIZPR/view?usp=drive_link" aria-label="Albertirsai Híradó 2017.03 lapszám megnyitása">albertirsai-hirado-2017-03.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1QN5cm2M5nUYt1wZYWq-Q-54c5eBMIZPR/view?usp=drive_link" aria-label="Albertirsai Híradó 2017.03 lapszám megnyitása"><time datetime="2017-03">2017.03</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2017-04">2017.04</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1PNcBsrWKNJIuQcnpMsg1UpRv-J8PRQBI/view?usp=drive_link" aria-label="Albertirsai Híradó 2017.04 lapszám megnyitása">albertirsai-hirado-2017-04.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1PNcBsrWKNJIuQcnpMsg1UpRv-J8PRQBI/view?usp=drive_link" aria-label="Albertirsai Híradó 2017.04 lapszám megnyitása"><time datetime="2017-04">2017.04</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2017-05">2017.05</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1vtSmtfwzaU_4SWviB8ioxGQWyq37-NeW/view?usp=drive_link" aria-label="Albertirsai Híradó 2017.05 lapszám megnyitása">albertirsai-hirado-2017-05.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1vtSmtfwzaU_4SWviB8ioxGQWyq37-NeW/view?usp=drive_link" aria-label="Albertirsai Híradó 2017.05 lapszám megnyitása"><time datetime="2017-05">2017.05</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2017-06">2017.06</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1kaBvHi9F2avzVpeYDB_mLqsQDEoFrbKB/view?usp=drive_link" aria-label="Albertirsai Híradó 2017.06 lapszám megnyitása">albertirsai-hirado-2017-06.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1kaBvHi9F2avzVpeYDB_mLqsQDEoFrbKB/view?usp=drive_link" aria-label="Albertirsai Híradó 2017.06 lapszám megnyitása"><time datetime="2017-06">2017.06</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2017-08">2017.08</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1ihZA_jwznUy2E5_kJZN1gJA-ievrmG3g/view?usp=drive_link" aria-label="Albertirsai Híradó 2017.08 lapszám megnyitása">albertirsai-hirado-2017-08.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1ihZA_jwznUy2E5_kJZN1gJA-ievrmG3g/view?usp=drive_link" aria-label="Albertirsai Híradó 2017.08 lapszám megnyitása"><time datetime="2017-08">2017.08</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2017-09">2017.09</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1F67BssK1Jb2diKRp1WjWYHV4b6GBepKL/view?usp=drive_link" aria-label="Albertirsai Híradó 2017.09 lapszám megnyitása">albertirsai-hirado-2017-09.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1F67BssK1Jb2diKRp1WjWYHV4b6GBepKL/view?usp=drive_link" aria-label="Albertirsai Híradó 2017.09 lapszám megnyitása"><time datetime="2017-09">2017.09</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2017-10">2017.10</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1CewNc4wedhSA_W6WS7X_xK9PyhV2i5_u/view?usp=drive_link" aria-label="Albertirsai Híradó 2017.10 lapszám megnyitása">albertirsai-hirado-2017-10.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1CewNc4wedhSA_W6WS7X_xK9PyhV2i5_u/view?usp=drive_link" aria-label="Albertirsai Híradó 2017.10 lapszám megnyitása"><time datetime="2017-10">2017.10</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2017-11">2017.11</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1Q3FhJzS4UXkvoCcXiwdnHx1DYynDPi82/view?usp=drive_link" aria-label="Albertirsai Híradó 2017.11 lapszám megnyitása">albertirsai-hirado-2017-11.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1Q3FhJzS4UXkvoCcXiwdnHx1DYynDPi82/view?usp=drive_link" aria-label="Albertirsai Híradó 2017.11 lapszám megnyitása"><time datetime="2017-11">2017.11</time></h3>
       </article>
 	  <article class="issue">
-        <h3><time datetime="2017-12">2017.12</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1tPJeQYTY9xqZDfRIjyJva2spOMi3KD3k/view?usp=drive_link" aria-label="Albertirsai Híradó 2017.12 lapszám megnyitása">albertirsai-hirado-2017-12.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1tPJeQYTY9xqZDfRIjyJva2spOMi3KD3k/view?usp=drive_link" aria-label="Albertirsai Híradó 2017.12 lapszám megnyitása"><time datetime="2017-12">2017.12</time></h3>
       </article>
     </div>
   </section>
@@ -398,16 +339,13 @@ footer { padding-block: 24px 48px; border-top: 1px solid var(--line); }
     <p>XXVIII. évfolyam, rendszeresség: havonta</p>
     <div class="issue-list">
       <article class="issue">
-        <h3><time datetime="2016-01">2016.01</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1SylGsDUV4C-Jw_82SY2bo-iuyJKWcmWz/view?usp=drive_link" aria-label="Albertirsai Híradó 2016.01 lapszám megnyitása">albertirsai-hirado-2016-01.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1SylGsDUV4C-Jw_82SY2bo-iuyJKWcmWz/view?usp=drive_link" aria-label="Albertirsai Híradó 2016.01 lapszám megnyitása"><time datetime="2016-01">2016.01</time></h3>
       </article>
 	    <article class="issue">
-        <h3><time datetime="2016-02">2016.02</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1yTXTklTsm1932jQNxqTIXGz2GAKE2Kce/view?usp=drive_link" aria-label="Albertirsai Híradó 2016.02 lapszám megnyitása">albertirsai-hirado-2016-02.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1yTXTklTsm1932jQNxqTIXGz2GAKE2Kce/view?usp=drive_link" aria-label="Albertirsai Híradó 2016.02 lapszám megnyitása"><time datetime="2016-02">2016.02</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2016-03">2016.03</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1HFMJ3Sb0iG-wgxjOwHgQwQSIQrxnamOG/view?usp=drive_link" aria-label="Albertirsai Híradó 2016.03 lapszám megnyitása">albertirsai-hirado-2016-03.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1HFMJ3Sb0iG-wgxjOwHgQwQSIQrxnamOG/view?usp=drive_link" aria-label="Albertirsai Híradó 2016.03 lapszám megnyitása"><time datetime="2016-03">2016.03</time></h3>
       </article>
     </div>
   </section>
@@ -417,16 +355,13 @@ footer { padding-block: 24px 48px; border-top: 1px solid var(--line); }
     <p>XXV. évfolyam, rendszeresség: havonta</p>
     <div class="issue-list">
       <article class="issue">
-        <h3><time datetime="2013-01">2013.01</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1dP2RTatIR83hDDcSdcdZMR6UcZaPUn3u/view?usp=drive_link" aria-label="Albertirsai Híradó 2013.01 lapszám megnyitása">albertirsai-hirado-2013-01.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1dP2RTatIR83hDDcSdcdZMR6UcZaPUn3u/view?usp=drive_link" aria-label="Albertirsai Híradó 2013.01 lapszám megnyitása"><time datetime="2013-01">2013.01</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2013-03">2013.03</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/18SJUGYwEg8Whyz6QMA_Ai-rjfeZXL1tJ/view?usp=drive_link" aria-label="Albertirsai Híradó 2013.03 lapszám megnyitása">albertirsai-hirado-2013-03.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/18SJUGYwEg8Whyz6QMA_Ai-rjfeZXL1tJ/view?usp=drive_link" aria-label="Albertirsai Híradó 2013.03 lapszám megnyitása"><time datetime="2013-03">2013.03</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2013-06">2013.06</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1bGhYvr3Zw1UPoeLGcdVOqX20yReBRPAv/view?usp=drive_link" aria-label="Albertirsai Híradó 2013.06 lapszám megnyitása">albertirsai-hirado-2013-06.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1bGhYvr3Zw1UPoeLGcdVOqX20yReBRPAv/view?usp=drive_link" aria-label="Albertirsai Híradó 2013.06 lapszám megnyitása"><time datetime="2013-06">2013.06</time></h3>
       </article>
     </div>
   </section>
@@ -436,28 +371,22 @@ footer { padding-block: 24px 48px; border-top: 1px solid var(--line); }
     <p>XXIV. évfolyam, rendszeresség: havonta</p>
     <div class="issue-list">
       <article class="issue">
-        <h3><time datetime="2012-03">2012.03</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1KspsPwOs3G5dis3LyX7x9QBM4Apnp48T/view?usp=drive_link" aria-label="Albertirsai Híradó 2012.03 lapszám megnyitása">albertirsai-hirado-2012-03.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1KspsPwOs3G5dis3LyX7x9QBM4Apnp48T/view?usp=drive_link" aria-label="Albertirsai Híradó 2012.03 lapszám megnyitása"><time datetime="2012-03">2012.03</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2012-04">2012.04</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1hi3NJHBwMZWZ7W1oNuD0QnRlaKoMWA-d/view?usp=drive_link" aria-label="Albertirsai Híradó 2012.04 lapszám megnyitása">albertirsai-hirado-2012-04.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1hi3NJHBwMZWZ7W1oNuD0QnRlaKoMWA-d/view?usp=drive_link" aria-label="Albertirsai Híradó 2012.04 lapszám megnyitása"><time datetime="2012-04">2012.04</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2012-07">2012.07</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1o4MaQh_Ae5YF4iXR2f9xfQTHWoYS2nVt/view?usp=drive_link" aria-label="Albertirsai Híradó 2012.07 lapszám megnyitása">albertirsai-hirado-2012-07.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1o4MaQh_Ae5YF4iXR2f9xfQTHWoYS2nVt/view?usp=drive_link" aria-label="Albertirsai Híradó 2012.07 lapszám megnyitása"><time datetime="2012-07">2012.07</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2012-08">2012.08</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1LLUqA6pHA3ivYfBIySWurpBtZOjG1PLk/view?usp=drive_link" aria-label="Albertirsai Híradó 2012.08 lapszám megnyitása">albertirsai-hirado-2012-08.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1LLUqA6pHA3ivYfBIySWurpBtZOjG1PLk/view?usp=drive_link" aria-label="Albertirsai Híradó 2012.08 lapszám megnyitása"><time datetime="2012-08">2012.08</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2012-11">2012.11</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1HK0amTrlhXJT9f6PyPvi7NkWVMB4pXaS/view?usp=drive_link" aria-label="Albertirsai Híradó 2012.11 lapszám megnyitása">albertirsai-hirado-2012-11.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1HK0amTrlhXJT9f6PyPvi7NkWVMB4pXaS/view?usp=drive_link" aria-label="Albertirsai Híradó 2012.11 lapszám megnyitása"><time datetime="2012-11">2012.11</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2012-12">2012.12</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/176VDeTtzmyZ-jA2in9W59pY74oUzuKJT/view?usp=drive_link" aria-label="Albertirsai Híradó 2012.12 lapszám megnyitása">albertirsai-hirado-2012-12.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/176VDeTtzmyZ-jA2in9W59pY74oUzuKJT/view?usp=drive_link" aria-label="Albertirsai Híradó 2012.12 lapszám megnyitása"><time datetime="2012-12">2012.12</time></h3>
       </article>
     </div>
   </section>
@@ -467,40 +396,31 @@ footer { padding-block: 24px 48px; border-top: 1px solid var(--line); }
     <p>XXIII. évfolyam, rendszeresség: havonta</p>
     <div class="issue-list">
       <article class="issue">
-        <h3><time datetime="2011-02">2011.02</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1P2VqmDTEcqh8j2841mYRdMUci6-zg37w/view?usp=drive_link" aria-label="Albertirsai Híradó 2011.02 lapszám megnyitása">albertirsai-hirado-2011-02.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1P2VqmDTEcqh8j2841mYRdMUci6-zg37w/view?usp=drive_link" aria-label="Albertirsai Híradó 2011.02 lapszám megnyitása"><time datetime="2011-02">2011.02</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2011-03">2011.03</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1zdUeNE7-1MvbQPteTa8wNxGxxI8wOLmv/view?usp=drive_link" aria-label="Albertirsai Híradó 2011.03 lapszám megnyitása">albertirsai-hirado-2011-03.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1zdUeNE7-1MvbQPteTa8wNxGxxI8wOLmv/view?usp=drive_link" aria-label="Albertirsai Híradó 2011.03 lapszám megnyitása"><time datetime="2011-03">2011.03</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2011-04">2011.04</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/10VBHEscIHhjecptfd1Yf9b6d48Rshki0/view?usp=drive_link" aria-label="Albertirsai Híradó 2011.04 lapszám megnyitása">albertirsai-hirado-2011-04.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/10VBHEscIHhjecptfd1Yf9b6d48Rshki0/view?usp=drive_link" aria-label="Albertirsai Híradó 2011.04 lapszám megnyitása"><time datetime="2011-04">2011.04</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2011-05">2011.05</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1GiyL2mjM_5FHw_9L7pm9HSHrQoBkL_8x/view?usp=drive_link" aria-label="Albertirsai Híradó 2011.05 lapszám megnyitása">albertirsai-hirado-2011-05.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1GiyL2mjM_5FHw_9L7pm9HSHrQoBkL_8x/view?usp=drive_link" aria-label="Albertirsai Híradó 2011.05 lapszám megnyitása"><time datetime="2011-05">2011.05</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2011-06">2011.06</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1xEF-wgHdxK8NEEICoi5FbXP8BHF4pwGL/view?usp=drive_link" aria-label="Albertirsai Híradó 2011.06 lapszám megnyitása">albertirsai-hirado-2011-06.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1xEF-wgHdxK8NEEICoi5FbXP8BHF4pwGL/view?usp=drive_link" aria-label="Albertirsai Híradó 2011.06 lapszám megnyitása"><time datetime="2011-06">2011.06</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2011-07">2011.07</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1YPg-llSNamG-YLZI6VX0IApJ4cFXLeej/view?usp=drive_link" aria-label="Albertirsai Híradó 2011.07 lapszám megnyitása">albertirsai-hirado-2011-07.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1YPg-llSNamG-YLZI6VX0IApJ4cFXLeej/view?usp=drive_link" aria-label="Albertirsai Híradó 2011.07 lapszám megnyitása"><time datetime="2011-07">2011.07</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2011-08">2011.08</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1RRfCqtF8c0gVinIWxz23Nvn9eoaPVj3-/view?usp=drive_link" aria-label="Albertirsai Híradó 2011.08 lapszám megnyitása">albertirsai-hirado-2011-08.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1RRfCqtF8c0gVinIWxz23Nvn9eoaPVj3-/view?usp=drive_link" aria-label="Albertirsai Híradó 2011.08 lapszám megnyitása"><time datetime="2011-08">2011.08</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2011-09">2011.09</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/18Ca_TblL9c1eoxSbAeK0wmkVCqMGur-E/view?usp=drive_link" aria-label="Albertirsai Híradó 2011.09 lapszám megnyitása">albertirsai-hirado-2011-09.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/18Ca_TblL9c1eoxSbAeK0wmkVCqMGur-E/view?usp=drive_link" aria-label="Albertirsai Híradó 2011.09 lapszám megnyitása"><time datetime="2011-09">2011.09</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2011-11">2011.11</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/18mvvclEWyDls0XHhNgvtF4n0zIyg2YuC/view?usp=drive_link" aria-label="Albertirsai Híradó 2011.11 lapszám megnyitása">albertirsai-hirado-2011-11.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/18mvvclEWyDls0XHhNgvtF4n0zIyg2YuC/view?usp=drive_link" aria-label="Albertirsai Híradó 2011.11 lapszám megnyitása"><time datetime="2011-11">2011.11</time></h3>
       </article>
     </div>
   </section>
@@ -510,40 +430,31 @@ footer { padding-block: 24px 48px; border-top: 1px solid var(--line); }
     <p>XXII. évfolyam, rendszeresség: havonta</p>
     <div class="issue-list">
       <article class="issue">
-        <h3><time datetime="2010-01">2010.01</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1-1TDLh2EXrQj4H-YQH2QE7vj97L2EjLb/view?usp=drive_link" aria-label="Albertirsai Híradó 2010.01 lapszám megnyitása">albertirsai-hirado-2010-01.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1-1TDLh2EXrQj4H-YQH2QE7vj97L2EjLb/view?usp=drive_link" aria-label="Albertirsai Híradó 2010.01 lapszám megnyitása"><time datetime="2010-01">2010.01</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2010-02">2010.02</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/13IpsQwTXofCviRSI18IQa1IYsOoJe2m5/view?usp=drive_link" aria-label="Albertirsai Híradó 2010.02 lapszám megnyitása">albertirsai-hirado-2010-02.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/13IpsQwTXofCviRSI18IQa1IYsOoJe2m5/view?usp=drive_link" aria-label="Albertirsai Híradó 2010.02 lapszám megnyitása"><time datetime="2010-02">2010.02</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2010-03">2010.03</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1gotP7v1fCCEqay3SVKnd8oAPT14YXS7p/view?usp=drive_link" aria-label="Albertirsai Híradó 2010.03 lapszám megnyitása">albertirsai-hirado-2010-03.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1gotP7v1fCCEqay3SVKnd8oAPT14YXS7p/view?usp=drive_link" aria-label="Albertirsai Híradó 2010.03 lapszám megnyitása"><time datetime="2010-03">2010.03</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2010-04">2010.04</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1r0KtsweV0CoqDzOw61lJsnF5248WCaGC/view?usp=drive_link" aria-label="Albertirsai Híradó 2010.04 lapszám megnyitása">albertirsai-hirado-2010-04.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1r0KtsweV0CoqDzOw61lJsnF5248WCaGC/view?usp=drive_link" aria-label="Albertirsai Híradó 2010.04 lapszám megnyitása"><time datetime="2010-04">2010.04</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2010-05">2010.05</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1hrwa3blmNnyG8euQQZiwGaEz6M1-ZnnI/view?usp=drive_link" aria-label="Albertirsai Híradó 2010.05 lapszám megnyitása">albertirsai-hirado-2010-05.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1hrwa3blmNnyG8euQQZiwGaEz6M1-ZnnI/view?usp=drive_link" aria-label="Albertirsai Híradó 2010.05 lapszám megnyitása"><time datetime="2010-05">2010.05</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2010-07">2010.07</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1WHph-__BhLaQ6ud0xJl2da5xweRX4_MP/view?usp=drive_link" aria-label="Albertirsai Híradó 2010.07 lapszám megnyitása">albertirsai-hirado-2010-07.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1WHph-__BhLaQ6ud0xJl2da5xweRX4_MP/view?usp=drive_link" aria-label="Albertirsai Híradó 2010.07 lapszám megnyitása"><time datetime="2010-07">2010.07</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2010-08">2010.08</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/15RmeD406p6XSoF7d5Xi_RXWMCYj3Z7Mq/view?usp=drive_link" aria-label="Albertirsai Híradó 2010.08 lapszám megnyitása">albertirsai-hirado-2010-08.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/15RmeD406p6XSoF7d5Xi_RXWMCYj3Z7Mq/view?usp=drive_link" aria-label="Albertirsai Híradó 2010.08 lapszám megnyitása"><time datetime="2010-08">2010.08</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2010-10">2010.10</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1lnog-YsdLdMznNLJItnjdHZFhGWj0-rT/view?usp=drive_link" aria-label="Albertirsai Híradó 2010.10 lapszám megnyitása">albertirsai-hirado-2010-10.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1lnog-YsdLdMznNLJItnjdHZFhGWj0-rT/view?usp=drive_link" aria-label="Albertirsai Híradó 2010.10 lapszám megnyitása"><time datetime="2010-10">2010.10</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2010-12">2010.12</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1uoVDwITq8zHLohSim5oVmL2x6-Lf9Lk3/view?usp=drive_link" aria-label="Albertirsai Híradó 2010.12 lapszám megnyitása">albertirsai-hirado-2010-12.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1uoVDwITq8zHLohSim5oVmL2x6-Lf9Lk3/view?usp=drive_link" aria-label="Albertirsai Híradó 2010.12 lapszám megnyitása"><time datetime="2010-12">2010.12</time></h3>
       </article>
     </div>
   </section>
@@ -553,32 +464,25 @@ footer { padding-block: 24px 48px; border-top: 1px solid var(--line); }
     <p>XXI. évfolyam, rendszeresség: havonta</p>
     <div class="issue-list">
       <article class="issue">
-        <h3><time datetime="2009-02">2009.02</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1BfsYSE-phraoEq-PJ2kPyeAscJHkOFSt/view?usp=drive_link" aria-label="Albertirsai Híradó 2009.02 lapszám megnyitása">albertirsai-hirado-2009-02.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1BfsYSE-phraoEq-PJ2kPyeAscJHkOFSt/view?usp=drive_link" aria-label="Albertirsai Híradó 2009.02 lapszám megnyitása"><time datetime="2009-02">2009.02</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2009-04">2009.04</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1ramudIRuzicZu61ZwAlbM0v4k0lkRvgI/view?usp=drive_link" aria-label="Albertirsai Híradó 2009.04 lapszám megnyitása">albertirsai-hirado-2009-04.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1ramudIRuzicZu61ZwAlbM0v4k0lkRvgI/view?usp=drive_link" aria-label="Albertirsai Híradó 2009.04 lapszám megnyitása"><time datetime="2009-04">2009.04</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2009-05">2009.05</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1syIDeBhtrJU-x2NcGWDmGCrOtE4g5J8E/view?usp=drive_link" aria-label="Albertirsai Híradó 2009.05 lapszám megnyitása">albertirsai-hirado-2009-05.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1syIDeBhtrJU-x2NcGWDmGCrOtE4g5J8E/view?usp=drive_link" aria-label="Albertirsai Híradó 2009.05 lapszám megnyitása"><time datetime="2009-05">2009.05</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2009-06">2009.06</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1wP1HXp9a1v6jmSW4-sQ6_Y5AGHmfegOU/view?usp=drive_link" aria-label="Albertirsai Híradó 2009.06 lapszám megnyitása">albertirsai-hirado-2009-06.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1wP1HXp9a1v6jmSW4-sQ6_Y5AGHmfegOU/view?usp=drive_link" aria-label="Albertirsai Híradó 2009.06 lapszám megnyitása"><time datetime="2009-06">2009.06</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2009-10">2009.10</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/19Sj75z6SYOW0plfTcqEzuXHB9ixzvUbJ/view?usp=drive_link" aria-label="Albertirsai Híradó 2009.10 lapszám megnyitása">albertirsai-hirado-2009-10.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/19Sj75z6SYOW0plfTcqEzuXHB9ixzvUbJ/view?usp=drive_link" aria-label="Albertirsai Híradó 2009.10 lapszám megnyitása"><time datetime="2009-10">2009.10</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2009-11">2009.11</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1sHqmzaob-U7OEe0aFKdbIvWc6gB2D0cc/view?usp=drive_link" aria-label="Albertirsai Híradó 2009.11 lapszám megnyitása">albertirsai-hirado-2009-11.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1sHqmzaob-U7OEe0aFKdbIvWc6gB2D0cc/view?usp=drive_link" aria-label="Albertirsai Híradó 2009.11 lapszám megnyitása"><time datetime="2009-11">2009.11</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2009-12">2009.12</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1iupKntmrWCCcxQG2rTXy01FUyP-JDA1t/view?usp=drive_link" aria-label="Albertirsai Híradó 2009.12 lapszám megnyitása">albertirsai-hirado-2009-12.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1iupKntmrWCCcxQG2rTXy01FUyP-JDA1t/view?usp=drive_link" aria-label="Albertirsai Híradó 2009.12 lapszám megnyitása"><time datetime="2009-12">2009.12</time></h3>
       </article>
     </div>
   </section>
@@ -588,32 +492,25 @@ footer { padding-block: 24px 48px; border-top: 1px solid var(--line); }
     <p>XX. évfolyam, rendszeresség: havonta</p>
     <div class="issue-list">
       <article class="issue">
-        <h3><time datetime="2008-03">2008.03</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1Wyo8Dy-6dZcntirWmanH6JupYDfn_SIL/view?usp=drive_link" aria-label="Albertirsai Híradó 2008.03 lapszám megnyitása">albertirsai-hirado-2008-03.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1Wyo8Dy-6dZcntirWmanH6JupYDfn_SIL/view?usp=drive_link" aria-label="Albertirsai Híradó 2008.03 lapszám megnyitása"><time datetime="2008-03">2008.03</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2008-04">2008.04</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1cozdZ3h1tEODkMq1_73VTg3fWTFcQjsc/view?usp=drive_link" aria-label="Albertirsai Híradó 2008.04 lapszám megnyitása">albertirsai-hirado-2008-04.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1cozdZ3h1tEODkMq1_73VTg3fWTFcQjsc/view?usp=drive_link" aria-label="Albertirsai Híradó 2008.04 lapszám megnyitása"><time datetime="2008-04">2008.04</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2008-05">2008.05</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/13oUCHC10OhBSFl2Eafo66w_Bdu7CENrO/view?usp=drive_link" aria-label="Albertirsai Híradó 2008.05 lapszám megnyitása">albertirsai-hirado-2008-05.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/13oUCHC10OhBSFl2Eafo66w_Bdu7CENrO/view?usp=drive_link" aria-label="Albertirsai Híradó 2008.05 lapszám megnyitása"><time datetime="2008-05">2008.05</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2008-07">2008.07</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1yHdrUrLbDdhct4fUjaIoBgIQP2ACJzBb/view?usp=drive_link" aria-label="Albertirsai Híradó 2008.07 lapszám megnyitása">albertirsai-hirado-2008-07.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1yHdrUrLbDdhct4fUjaIoBgIQP2ACJzBb/view?usp=drive_link" aria-label="Albertirsai Híradó 2008.07 lapszám megnyitása"><time datetime="2008-07">2008.07</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2008-09">2008.09</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1BmKF_z_hLXDtC2k_A9X8acBeo_-kGxyV/view?usp=drive_link" aria-label="Albertirsai Híradó 2008.09 lapszám megnyitása">albertirsai-hirado-2008-09.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1BmKF_z_hLXDtC2k_A9X8acBeo_-kGxyV/view?usp=drive_link" aria-label="Albertirsai Híradó 2008.09 lapszám megnyitása"><time datetime="2008-09">2008.09</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2008-10">2008.10</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/15ELWxK9Tow0INK12myQO6OfrdOcOVUR7/view?usp=drive_link" aria-label="Albertirsai Híradó 2008.10 lapszám megnyitása">albertirsai-hirado-2008-10.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/15ELWxK9Tow0INK12myQO6OfrdOcOVUR7/view?usp=drive_link" aria-label="Albertirsai Híradó 2008.10 lapszám megnyitása"><time datetime="2008-10">2008.10</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2008-12">2008.12</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1d1ekBmCMUpSoS8xkLlDNA_X3RJjZjd7Z/view?usp=drive_link" aria-label="Albertirsai Híradó 2008.12 lapszám megnyitása">albertirsai-hirado-2008-12.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1d1ekBmCMUpSoS8xkLlDNA_X3RJjZjd7Z/view?usp=drive_link" aria-label="Albertirsai Híradó 2008.12 lapszám megnyitása"><time datetime="2008-12">2008.12</time></h3>
       </article>
     </div>
   </section>
@@ -623,24 +520,19 @@ footer { padding-block: 24px 48px; border-top: 1px solid var(--line); }
     <p>XIX. évfolyam, rendszeresség: havonta</p>
     <div class="issue-list">
       <article class="issue">
-        <h3><time datetime="2007-06">2007.06</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1t1HM9g0ck_nHJXxK-wQs_0BWsT9qlr2R/view?usp=drive_link" aria-label="Albertirsai Híradó 2007.06 lapszám megnyitása">albertirsai-hirado-2007-06.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1t1HM9g0ck_nHJXxK-wQs_0BWsT9qlr2R/view?usp=drive_link" aria-label="Albertirsai Híradó 2007.06 lapszám megnyitása"><time datetime="2007-06">2007.06</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2007-07">2007.07</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1LTYeo-n-CzWZEZFCgbZfrTh8xOSOMycF/view?usp=drive_link" aria-label="Albertirsai Híradó 2007.07 lapszám megnyitása">albertirsai-hirado-2007-07.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1LTYeo-n-CzWZEZFCgbZfrTh8xOSOMycF/view?usp=drive_link" aria-label="Albertirsai Híradó 2007.07 lapszám megnyitása"><time datetime="2007-07">2007.07</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2007-09">2007.09</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1QXHilcGfG1tA1eXEwSoJ_l-paKjKCLZZ/view?usp=drive_link" aria-label="Albertirsai Híradó 2007.09 lapszám megnyitása">albertirsai-hirado-2007-09.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1QXHilcGfG1tA1eXEwSoJ_l-paKjKCLZZ/view?usp=drive_link" aria-label="Albertirsai Híradó 2007.09 lapszám megnyitása"><time datetime="2007-09">2007.09</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2007-11">2007.11</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/17o124cJJWy1YxgAcTlRXL4RIn34O27Dy/view?usp=drive_link" aria-label="Albertirsai Híradó 2007.11 lapszám megnyitása">albertirsai-hirado-2007-11.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/17o124cJJWy1YxgAcTlRXL4RIn34O27Dy/view?usp=drive_link" aria-label="Albertirsai Híradó 2007.11 lapszám megnyitása"><time datetime="2007-11">2007.11</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2007-12">2007.12</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1kdYjLxX318viM2QjI0CxU7EYShyrTaB7/view?usp=drive_link" aria-label="Albertirsai Híradó 2007.12 lapszám megnyitása">albertirsai-hirado-2007-12.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1kdYjLxX318viM2QjI0CxU7EYShyrTaB7/view?usp=drive_link" aria-label="Albertirsai Híradó 2007.12 lapszám megnyitása"><time datetime="2007-12">2007.12</time></h3>
       </article>
     </div>
   </section>
@@ -650,16 +542,13 @@ footer { padding-block: 24px 48px; border-top: 1px solid var(--line); }
     <p>XVIII. évfolyam, rendszeresség: havonta</p>
     <div class="issue-list">
       <article class="issue">
-        <h3><time datetime="2006-05">2006.05</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1aHeFr-QpQbuiYRII0n_0E4AxbuuzmwEz/view?usp=sharing" aria-label="Albertirsai Híradó 2006.05 lapszám megnyitása">albertirsai-hirado-2006-05.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1aHeFr-QpQbuiYRII0n_0E4AxbuuzmwEz/view?usp=sharing" aria-label="Albertirsai Híradó 2006.05 lapszám megnyitása"><time datetime="2006-05">2006.05</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2006-11">2006.11</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/12cK58tzrtODZ3d2ccqGeCqq2luJTZjFT/view?usp=sharing" aria-label="Albertirsai Híradó 2006.11 lapszám megnyitása">albertirsai-hirado-2006-11.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/12cK58tzrtODZ3d2ccqGeCqq2luJTZjFT/view?usp=sharing" aria-label="Albertirsai Híradó 2006.11 lapszám megnyitása"><time datetime="2006-11">2006.11</time></h3>
       </article>
       <article class="issue">
-        <h3><time datetime="2006-12">2006.12</time></h3>
-        <a class="pdf-link" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1lVdaieWUzIwfjtnWLLzNZFVCZmllv7Ly/view?usp=drive_link" aria-label="Albertirsai Híradó 2006.12 lapszám megnyitása">albertirsai-hirado-2006-12.pdf</a>
+        <h3 role="link" tabindex="0" data-pdf-url="https://drive.google.com/file/d/1lVdaieWUzIwfjtnWLLzNZFVCZmllv7Ly/view?usp=drive_link" aria-label="Albertirsai Híradó 2006.12 lapszám megnyitása"><time datetime="2006-12">2006.12</time></h3>
       </article>
     </div>
   </section>
@@ -668,6 +557,18 @@ footer { padding-block: 24px 48px; border-top: 1px solid var(--line); }
   <footer>
     <p>Albertirsa</p>
   </footer>
+  <script>
+    document.querySelectorAll('.issue h3[data-pdf-url]').forEach(heading => {
+      const openPdf = () => window.open(heading.dataset.pdfUrl, '_blank', 'noopener,noreferrer');
+      heading.addEventListener('click', openPdf);
+      heading.addEventListener('keydown', event => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          openPdf();
+        }
+      });
+    });
+  </script>
   <script src="assets/js/hirado-search.js"></script>
 </body>
 </html>
