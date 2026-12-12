@@ -5,6 +5,11 @@
 
   if (!input || !status || !results) return;
 
+  const pdfUrls = new Map(
+    Array.from(document.querySelectorAll('.issue h3[data-pdf-url]'))
+      .map(heading => [heading.querySelector('time')?.dateTime, heading.dataset.pdfUrl])
+      .filter(([dateTime, url]) => dateTime && url)
+  );
   let documents = [];
 
   const normalize = value => value
@@ -65,9 +70,11 @@
       const issue = document.year && document.issue
         ? `${document.year}.${document.issue}`
         : document.fileName;
-      const url = `${document.pdfPath}#page=${page.page}`;
+      const pdfUrl = pdfUrls.get(`${document.year}-${document.issue}`) || document.pdfPath;
+      const url = new URL(pdfUrl, window.location.href);
+      url.hash = `page=${page.page}`;
       const snippet = escapeHtml(makeSnippet(page.text, terms));
-      return `<article class="search-result"><a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(issue)} - ${page.page}. oldal</a><p>${snippet}</p></article>`;
+      return `<article class="search-result"><a href="${escapeHtml(url.href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(issue)} - ${page.page}. oldal</a><p>${snippet}</p></article>`;
     }).join('');
   });
 })();
