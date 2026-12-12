@@ -21,9 +21,9 @@ h1 { margin: 0 0 24px; font-size: clamp(32px, 5vw, 52px); line-height: 1.1; }
 .archive-year { scroll-margin-top: 24px; padding-block: 48px; border-top: 1px solid var(--line); }
 .archive-year h2 { margin: 0 0 24px; font-size: 32px; }
 .complete-year { margin-left: 0.35em; color: #218838; font-size: 0.8em; }
-.issue-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
-.issue { padding: 16px; border: 1px solid var(--line); }
-.issue h3 { width: fit-content; margin: 0 0 12px; padding: 2px 8px; border: 1px solid var(--line); border-radius: 16px; font: 400 14px/1.5 Georgia, serif; cursor: pointer; }
+.issue-list { display: flex; flex-wrap: wrap; gap: 8px; }
+.issue { margin: 0; }
+.issue h3 { width: fit-content; margin: 0; padding: 2px 8px; border: 1px solid var(--line); border-radius: 16px; font: 400 14px/1.5 Georgia, serif; cursor: pointer; }
 .issue h3:hover, .issue h3:focus-visible { background: var(--accent); outline: none; }
 .issue p { margin: 0 0 12px; }
 .pdf-link { color: var(--ink); font-weight: 700; overflow-wrap: anywhere; }
