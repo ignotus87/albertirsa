@@ -67,7 +67,7 @@
         : document.fileName;
       const url = `${document.pdfPath}#page=${page.page}`;
       const snippet = escapeHtml(makeSnippet(page.text, terms));
-      return `<article class="search-result"><a href="${escapeHtml(url)}">${escapeHtml(issue)} - ${page.page}. oldal</a><p>${snippet}</p></article>`;
+      return `<article class="search-result"><a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(issue)} - ${page.page}. oldal</a><p>${snippet}</p></article>`;
     }).join('');
   });
 })();
