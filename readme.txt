@@ -48,3 +48,14 @@ For local testing:
 Then open:
 
   http://localhost:8080/hirado.html
+
+# Preparation of new pdfs
+
+1. Scan pages in color
+2. Rotate pages if necessary
+3. Merge pages to single pdf (Windows: PDF24, Linux Mint: Stirling-PDF)
+4. OCRize pdf (Windows: PDF24, Linux Mint: gImageReader)
+5. Web optimize pdf (Windows: PDF24, Linux Mint: ?)
+6. Save pdf to Drive, add article and link to new issue
+7. Run index-hirado to make it searchable
+8. Commit and push
