@@ -6,6 +6,6 @@
     "index-hirado": "node scripts/index-hirado-pdfs.js"
   },
   "dependencies": {
-    "pdfjs-dist": "^5.4.449"
+    "pdfjs-dist": "^6.5.438"
   }
 }
