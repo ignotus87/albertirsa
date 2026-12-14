@@ -52,23 +52,27 @@ for (const fileName of pdfFiles) {
     continue;
   }
 
-  const pdf = await pdfjsLib.getDocument({ url: pdfPath, useSystemFonts: true }).promise;
+  const loadingTask = pdfjsLib.getDocument({ url: pdfPath, useSystemFonts: true });
   const pages = [];
 
-  for (let pageNumber = 1; pageNumber <= pdf.numPages; pageNumber += 1) {
-    const page = await pdf.getPage(pageNumber);
-    const content = await page.getTextContent();
-    const fontNames = {};
-    if (hasLegacyEncoding(content.items)) {
-      await page.getOperatorList();
-      for (const font of Object.keys(content.styles)) {
-        if (page.commonObjs.has(font)) fontNames[font] = page.commonObjs.get(font).name;
+  try {
+    const pdf = await loadingTask.promise;
+    for (let pageNumber = 1; pageNumber <= pdf.numPages; pageNumber += 1) {
+      const page = await pdf.getPage(pageNumber);
+      const content = await page.getTextContent();
+      const fontNames = {};
+      if (hasLegacyEncoding(content.items)) {
+        await page.getOperatorList();
+        for (const font of Object.keys(content.styles)) {
+          if (page.commonObjs.has(font)) fontNames[font] = page.commonObjs.get(font).name;
+        }
       }
+      const text = extractPageText(content.items, fontNames);
+      pages.push({ page: pageNumber, text });
     }
-    const text = extractPageText(content.items, fontNames);
-    pages.push({ page: pageNumber, text });
+  } finally {
+    await loadingTask.destroy();
   }
-  await pdf.destroy();
 
   const issueMatch = fileName.match(/(?:^|[^0-9])(20[0-9]{2})[-_]?([0-9]{2})(?:[^0-9]|$)/i);
   const year = issueMatch?.[1] || '';

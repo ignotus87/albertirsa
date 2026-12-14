@@ -54,8 +54,23 @@ Then open:
 1. Scan pages in color
 2. Rotate pages if necessary
 3. Merge pages to single pdf (Windows: PDF24, Linux Mint: Stirling-PDF)
-4. OCRize pdf (Windows: PDF24, Linux Mint: gImageReader)
+4. OCRize pdf (Windows: PDF24, Linux Mint: OcrMyPdf [*1])
 5. Web optimize pdf (Windows: PDF24, Linux Mint: ?)
-6. Save pdf to Drive, add article and link to new issue
-7. Run index-hirado to make it searchable
-8. Commit and push
+6. Compress pdf (Windows: PDF24, Linux Mint: Ghostscript [*2])
+7. Save pdf to Drive, add article and link to new issue
+8. Run index-hirado to make it searchable
+9. Commit and push
+
+## *1 OcrMyPdf
+
+Install:
+
+  sudo apt update && sudo apt install ocrmypdf tesseract-ocr-hun
+
+Add HU OCR layer:
+
+  ocrmypdf -l hun albertirsai-hirado-2015-01.pdf albertirsai-hirado-2015-01-ocr.pdf 
+
+## *2 Ghostscript
+
+  gs -sDEVICE=pdfwrite -dCompatibilityLevel=1.4 -dPDFSETTINGS=/ebook -dNOPAUSE -dQUIET -dBATCH -sOutputFile=compressed.pdf input.pdf
