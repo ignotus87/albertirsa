@@ -51,9 +51,9 @@ Then open:
 
 # Preparation of new pdfs
 
-1. Scan pages in color
-2. Rotate pages if necessary
-3. Merge pages to single pdf (Windows: PDF24, Linux Mint: Stirling-PDF)
+1. Scan pages in color (NAPS2)
+2. Rotate pages if necessary (Windows: IrfanView, Linux Mint: gimgv)
+3. Merge pages to single pdf (Windows: PDF24, Linux Mint: img2pdf *.png -o combined.pdf)
 4. OCRize pdf (Windows: PDF24, Linux Mint: OcrMyPdf [*1])
 5. Web optimize pdf (Windows: PDF24, Linux Mint: ?)
 6. Compress pdf (Windows: PDF24, Linux Mint: Ghostscript [*2])
