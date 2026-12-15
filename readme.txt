@@ -56,7 +56,7 @@ Then open:
 3. Merge pages to single pdf (Windows: PDF24, Linux Mint: img2pdf *.png -o combined.pdf)
 4. OCRize pdf (Windows: PDF24, Linux Mint: OcrMyPdf [*1])
 5. Web optimize pdf (Windows: PDF24, Linux Mint: ?)
-6. Compress pdf (Windows: PDF24, Linux Mint: Ghostscript [*2])
+6. Compress pdf, if needed (Windows: PDF24, Linux Mint: Ghostscript [*2])
 7. Save pdf to Drive, add article and link to new issue
 8. Run index-hirado to make it searchable
 9. Commit and push
