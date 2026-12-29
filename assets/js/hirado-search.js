@@ -5,7 +5,7 @@
 
   if (!input || !status || !results) return;
 
-  const worker = new Worker('assets/js/hirado-search-worker.js');
+  const worker = new Worker('assets/js/hirado-search-worker.js?v=20261229');
   let documentCount = 0;
   let ready = false;
   let requestId = 0;
